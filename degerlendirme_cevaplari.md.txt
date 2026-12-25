@@ -1,0 +1,16 @@
+# Değerlendirme Soruları
+
+1. **Bu problem neden bir regresyon problemidir?**
+   Hedef değişken olan günlük enerji tüketimi (kWh) ayrık bir sınıf değil, sürekli sayısal bir değer olduğu için.
+
+2. **MSE ve MAE kayıp fonksiyonları arasındaki fark nedir?**
+   MSE hataların karesinin ortalamasını alır; MAE hataların mutlak değerinin ortalamasını alır.
+
+3. **Hangi kayıp fonksiyonu büyük tahmin hatalarına karşı daha duyarlıdır?**
+   MSE; hata büyüdükçe karesi katlanarak büyüdüğü için aykırı değerlere ve büyük sapmalara daha duyarlıdır.
+
+4. **Optimizer ve kayıp fonksiyonu arasındaki fark nedir?**
+   Kayıp fonksiyonu tahmin hatasını ölçer; optimizer (Adam) bu hatayı azaltmak için model ağırlıklarını günceller.
+
+5. **Modeli kaydetmenin ve yeniden yüklemenin avantajları nelerdir?**
+   Eğitimi tekrarlamadan hızlı tahmin üretir, sonuçları sabitler ve aynı ölçekleyici ile tutarlı çıkarım sağlar.
